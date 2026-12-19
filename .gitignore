@@ -1,0 +1,10 @@
+dist/
+*.deb
+*.mp4
+*.out
+.DS_Store
+plans/
+coverage.out
+.orchestrator/
+/shots
+/bus-studio
